@@ -1,0 +1,78 @@
+.kanban-area {
+    background: #f4f5f7;
+    padding: 12px;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+.kanban-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+@media (min-width: 768px) {
+    .kanban-row {
+        flex-wrap: nowrap;
+        min-height: 500px;
+    }
+}
+
+.kanban-column {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .kanban-column {
+        min-width: 280px;
+    }
+}
+
+.kanban-column-header {
+    background: #e2e4e6;
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.kanban-cards {
+    flex: 1;
+    min-height: 200px;
+}
+
+@media (min-width: 768px) {
+    .kanban-cards {
+        min-height: 440px;
+    }
+}
+
+.kanban-card {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+    background: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kanban-card:active {
+    transform: scale(1.01);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.kanban-card-title {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.score-dots {
+    color: #28a745;
+    letter-spacing: 2px;
+    font-size: 16px;
+}
